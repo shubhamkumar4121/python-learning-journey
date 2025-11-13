@@ -19,5 +19,5 @@ I'm documenting my daily coding practice and improvement — from basics to adva
 ---
 💬 *Feel free to explore my code and suggest improvements!*  
 
-### 🙌 Acknowledgements
-Special thanks to @saumya1singh for helping me understand loops and strings!
+
+
